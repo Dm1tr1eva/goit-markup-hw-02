@@ -24,7 +24,7 @@ a {
   font-size: 18px;
   text-transform: uppercase;
   color: #4d5ae5;
-  line-height: 1.16667;
+  line-height: 1.17;
   letter-spacing: 0.03em;
 }
 
@@ -78,7 +78,7 @@ a {
   /* font-weight: 700; */
   font-size: 56px;
   color: #fff;
-  line-height: 1.07143;
+  line-height: 1.07;
   letter-spacing: 0.02em;
 }
 
@@ -107,8 +107,9 @@ a {
   font-size: 36px;
   text-align: center;
   color: #2e2f42;
-  line-height: 1.11111;
+  line-height: 1.11;
   letter-spacing: 0.02em;
+  text-transform: capitalize;
 }
 
 .benefits__subtitle,
@@ -130,10 +131,16 @@ a {
   color: #434455;
   line-height: 1.5;
   letter-spacing: 0.02em;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
 }
 
+/* -------------------------team--------------------------- */
+
+.team {
+  background-color: #f4f4fd;
+}
+.team__item {
+  background-color: #fff;
+}
 /* -------------------------footer--------------------------- */
 
 .footer__text-white {
